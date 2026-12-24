@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.4.0](https://github.com/helalaou/AeroTizen/compare/cli-v3.3.0...cli-v3.4.0) (2026-12-24)
+
+
+### Features
+
+* **launcher:** add a setting to turn off automatic return ([#479](https://github.com/helalaou/AeroTizen/issues/479)) ([cf5aafb](https://github.com/helalaou/AeroTizen/commit/cf5aafb9a0a25bee062891f97db7c2aee66f7a5f))
+
 ## [3.3.0](https://github.com/helalaou/AeroTizen/compare/cli-v3.2.3...cli-v3.3.0) (2026-12-22)
 
 
